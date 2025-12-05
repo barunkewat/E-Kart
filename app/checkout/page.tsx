@@ -76,7 +76,7 @@ export default function CheckoutPage() {
           <Button
             type="submit"
             variant="default"
-            className="flex-1"
+            className="flex-1 cursor-pointer"
           >
             Proceed to Payment
           </Button>
